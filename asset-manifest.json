@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Akash-portfolio-FSAD/static/css/main.a7a54547.css",
+    "main.js": "/Akash-portfolio-FSAD/static/js/main.ddcefaeb.js",
+    "static/js/453.d89645bb.chunk.js": "/Akash-portfolio-FSAD/static/js/453.d89645bb.chunk.js",
+    "index.html": "/Akash-portfolio-FSAD/index.html",
+    "main.a7a54547.css.map": "/Akash-portfolio-FSAD/static/css/main.a7a54547.css.map",
+    "main.ddcefaeb.js.map": "/Akash-portfolio-FSAD/static/js/main.ddcefaeb.js.map",
+    "453.d89645bb.chunk.js.map": "/Akash-portfolio-FSAD/static/js/453.d89645bb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a7a54547.css",
+    "static/js/main.ddcefaeb.js"
+  ]
+}
